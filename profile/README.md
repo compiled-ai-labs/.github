@@ -14,6 +14,10 @@ with no model in the request path.
   — compiles incident postmortems and code samples into gate-verified Semgrep
   rules. The first reference implementation of the five-part shape (spec →
   compiler → gates → artifact → runtime).
+- **[terraform-policy-compiler](https://github.com/compiled-ai-labs/terraform-policy-compiler)**
+  — compiles plain-English Terraform policies into gate-verified Conftest/OPA Rego
+  rules. The second reference implementation, applying the same shape to Terraform
+  plan JSON instead of source code.
 
 ## Get involved
 
